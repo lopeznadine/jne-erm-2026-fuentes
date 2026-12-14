@@ -3,8 +3,8 @@
   "institucion": "Jurado Nacional de Elecciones",
   "lugar": "Perú",
   "anio": 2026,
-  "fecha": "2026-11-26",
-  "fecha_visible": "26 de noviembre de 2026",
+  "fecha": "2026-12-13",
+  "fecha_visible": "13 de diciembre de 2026",
   "proceso": "Elecciones regionales y municipales 2026",
   "titulo": "Amenazas y extorsión contra candidatos",
   "bajada": "Victimización y denuncias por extorsión, alertas contra candidaturas y riesgos electorales en el Perú.",
@@ -24,7 +24,7 @@
       "archivo": "denuncias-sidpol.html",
       "fuente": "MININTER / PNP / SIDPOL",
       "titulo": "Denuncias por extorsión",
-      "descripcion": "Denuncias policiales de la población general, por mes y territorio.",
+      "descripcion": "Modalidades de extorsión, lugar del hecho y tiempo hasta el registro policial.",
       "periodo": "Enero de 2019 a octubre de 2026"
     },
     {
