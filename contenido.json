@@ -40,6 +40,13 @@
       "titulo": "Riesgos electorales",
       "descripcion": "Riesgos registrados en las elecciones generales y en las ERM de 2026.",
       "periodo": "Corte al 17 de noviembre de 2026"
+    },
+    {
+      "archivo": "casos-campana.html",
+      "fuente": "JNE / Análisis integrado",
+      "titulo": "Amenazas, extorsión y ataques en las ERM 2026",
+      "descripcion": "Mapa interactivo de 108 casos y análisis de las exigencias de dinero y de retiro de la campaña.",
+      "periodo": "Mayo a noviembre de 2026"
     }
   ],
   "serie": {
