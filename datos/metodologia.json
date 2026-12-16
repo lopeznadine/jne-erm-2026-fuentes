@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "fecha_corte": "2026-12-16",
+  "registros_enviados": 44,
+  "perfiles": 4,
+  "regiones_del_corpus_principal": 14,
+  "borradores_con_relato_en_reserva": 5,
+  "grupos_sin_identificar": 1,
+  "casos_analiticos": 6,
+  "unidad": "Registro enviado con fuentes relacionadas; no número de víctimas o episodios.",
+  "publicacion": "Paráfrasis y agregados; se omiten entrevistas completas, citas acústicas no cotejadas y correspondencias privadas.",
+  "regla_celdas_pequenas": "Se agrupan regiones con menos de tres registros. No se publica cruce región/perfil ni vínculo de caso a región o cargo.",
+  "limitaciones": [
+    "Selección por disponibilidad de gestores e informantes, sin representatividad estadística.",
+    "Las correspondencias contextuales y los enlaces de episodios pendientes siguen señalados.",
+    "No se verificó la fidelidad acústica; no se publican citas literales de audio.",
+    "Las seis reconstrucciones no se sumaron al consolidado de 108 episodios."
+  ]
+}

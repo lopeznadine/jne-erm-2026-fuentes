@@ -1,0 +1,42 @@
+[
+  {
+    "region": "Amazonas",
+    "registros_enviados": 3
+  },
+  {
+    "region": "Arequipa",
+    "registros_enviados": 4
+  },
+  {
+    "region": "Cajamarca",
+    "registros_enviados": 5
+  },
+  {
+    "region": "Junín",
+    "registros_enviados": 3
+  },
+  {
+    "region": "La Libertad",
+    "registros_enviados": 4
+  },
+  {
+    "region": "Moquegua",
+    "registros_enviados": 5
+  },
+  {
+    "region": "Pasco",
+    "registros_enviados": 3
+  },
+  {
+    "region": "Tacna",
+    "registros_enviados": 3
+  },
+  {
+    "region": "Áncash",
+    "registros_enviados": 4
+  },
+  {
+    "region": "Regiones con menor cobertura (5)",
+    "registros_enviados": 10
+  }
+]

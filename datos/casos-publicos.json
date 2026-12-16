@@ -1,0 +1,140 @@
+[
+  {
+    "caso_id": "CP01",
+    "titulo": "Dinero y retiro exigidos",
+    "tema": "exigencias",
+    "fecha": "Relato examinado en el marco del estudio de las elecciones de 2026. La fecha precisa del episodio no se establece en esta ficha pública.",
+    "lugar": "Detalle territorial reservado para reducir la posibilidad de identificar a las personas.",
+    "tipo_de_hecho": "Amenazas con una exigencia económica y otra de abandono de actividad política, según el relato.",
+    "persona_o_grupo_afectado": "Una persona vinculada a una candidatura y su entorno.",
+    "que_ocurrio": "La fuente refiere presión combinada, búsqueda de atención y continuidad de participación. No se establece que se pagara ni que la continuidad significara ausencia de costos.",
+    "relacion_electoral": "El retiro es una conducta política expresamente exigida; la autoría continúa sin determinar.",
+    "fuente": "Síntesis de entrevistas anonimizadas y contraste documental del estudio; no es cita literal ni expediente verificado.",
+    "nota": "Reconstrucción analítica; no equivale a un episodio independiente adicional del consolidado.",
+    "secuencia": [
+      "Presión y exigencias referidas.",
+      "Atención y medidas de seguridad relatadas.",
+      "Continuidad de participación según la fuente."
+    ],
+    "dudas": [
+      "No se conoce la cronología completa del contacto.",
+      "La correspondencia documental no demuestra independencia entre las fuentes.",
+      "No se atribuye eficacia causal a las medidas."
+    ]
+  },
+  {
+    "caso_id": "CP02",
+    "titulo": "Presión económica y propósito por esclarecer",
+    "tema": "exigencias",
+    "fecha": "Relato examinado en el marco del estudio de las elecciones de 2026. La fecha precisa del episodio no se establece en esta ficha pública.",
+    "lugar": "Detalle territorial reservado para reducir la posibilidad de identificar a las personas.",
+    "tipo_de_hecho": "Exigencia económica descrita por una fuente institucional.",
+    "persona_o_grupo_afectado": "Una persona que participa en una candidatura.",
+    "que_ocurrio": "La fuente relata una denuncia, diligencias y medidas de resguardo. Deslinda la participación electoral como motivo de la presión. Proteger una actividad de campaña no prueba por sí solo el propósito de quien presiona.",
+    "relacion_electoral": "La condición de candidatura se distingue del móvil, expresamente deslindado por el informante.",
+    "fuente": "Síntesis de entrevistas anonimizadas y contraste documental del estudio; no es cita literal ni expediente verificado.",
+    "nota": "Reconstrucción analítica; no equivale a un episodio independiente adicional del consolidado.",
+    "secuencia": [
+      "Conocimiento de una denuncia.",
+      "Examen del contacto y aclaración del alcance electoral.",
+      "Medidas relatadas y dificultad de coordinación."
+    ],
+    "dudas": [
+      "No se confirmó un enlace individual con los registros documentales revisados.",
+      "La relación entre soportes de entrevista sigue siendo contextual.",
+      "Las dificultades institucionales requieren contraste antes de evaluar responsabilidades."
+    ]
+  },
+  {
+    "caso_id": "CP03",
+    "titulo": "Presión por una ventaja no monetaria",
+    "tema": "exigencias",
+    "fecha": "Relato examinado en el marco del estudio de las elecciones de 2026. La fecha precisa del episodio no se establece en esta ficha pública.",
+    "lugar": "Detalle territorial reservado para reducir la posibilidad de identificar a las personas.",
+    "tipo_de_hecho": "Solicitud de una ventaja vinculada con la campaña y advertencia de un perjuicio reputacional, según información indirecta.",
+    "persona_o_grupo_afectado": "Un equipo vinculado a una candidatura.",
+    "que_ocurrio": "La fuente atribuye a un tercero un pedido de acceso a una oportunidad dentro de la campaña. Relata una advertencia tras la negativa y una respuesta interna de rechazo. No describe un monto ni un pago.",
+    "relacion_electoral": "Se refiere a una actividad de campaña, sin exigencia de retiro descrita.",
+    "fuente": "Síntesis de entrevistas anonimizadas y contraste documental del estudio; no es cita literal ni expediente verificado.",
+    "nota": "Reconstrucción analítica; no equivale a un episodio independiente adicional del consolidado.",
+    "secuencia": [
+      "Pedido atribuido a un tercero.",
+      "Negativa y advertencia referidas.",
+      "Decisión interna del equipo y manejo del apoyo."
+    ],
+    "dudas": [
+      "Relato indirecto sin enlace documental individual confirmado.",
+      "No se acredita que se ejecutara el perjuicio anunciado.",
+      "No buscar apoyo no equivale a que una institución rechazara una solicitud."
+    ]
+  },
+  {
+    "caso_id": "CP04",
+    "titulo": "Amenazas, trámites y cambios de actividad",
+    "tema": "proteccion",
+    "fecha": "Relato examinado en el marco del estudio de las elecciones de 2026. La fecha precisa del episodio no se establece en esta ficha pública.",
+    "lugar": "Detalle territorial reservado para reducir la posibilidad de identificar a las personas.",
+    "tipo_de_hecho": "Referencias a amenazas con exigencia de retiro, trámites y cambios de actividad.",
+    "persona_o_grupo_afectado": "Personas vinculadas a candidaturas y equipos, en relatos distintos.",
+    "que_ocurrio": "Los relatos describen presión y ajustes de actividad, junto a trámites de protección. El cotejo distingue solicitud administrativa, denuncia policial y consulta de requisitos. Se mantienen las secuencias de cada fuente por separado.",
+    "relacion_electoral": "Algunos pasajes describen exigencia explícita de retiro. No se asigna ese propósito a todos los incidentes relacionados por tema.",
+    "fuente": "Síntesis de entrevistas anonimizadas y contraste documental del estudio; no es cita literal ni expediente verificado.",
+    "nota": "Reconstrucción analítica; no equivale a un episodio independiente adicional del consolidado.",
+    "secuencia": [
+      "Relatos de presión en secuencias separadas.",
+      "Decisiones de cuidado y trámites referidos.",
+      "Seguimientos documentales con diferencias sobre la vía utilizada."
+    ],
+    "dudas": [
+      "No está confirmada la identidad de todos los episodios entre fuentes.",
+      "Los objetos y fechas documentados no se fusionan en una cadena única.",
+      "Sin novedades posteriores no demuestra eficacia de protección."
+    ]
+  },
+  {
+    "caso_id": "CP05",
+    "titulo": "Distintas vías para buscar protección",
+    "tema": "proteccion",
+    "fecha": "Relato examinado en el marco del estudio de las elecciones de 2026. La fecha precisa del episodio no se establece en esta ficha pública.",
+    "lugar": "Detalle territorial reservado para reducir la posibilidad de identificar a las personas.",
+    "tipo_de_hecho": "Solicitudes y medidas preventivas, con distinto alcance de amenaza relatada.",
+    "persona_o_grupo_afectado": "Personas que participan en candidaturas; su identidad entre relatos no está confirmada.",
+    "que_ocurrio": "Una fuente refiere solicitudes por vías diferentes y otra describe una petición preventiva sin denuncia obtenida en su unidad. No pedir un trámite específico no significa no haber buscado apoyo por otro canal.",
+    "relacion_electoral": "El contexto es electoral; la exigencia que un agresor habría buscado imponer no queda precisada.",
+    "fuente": "Síntesis de entrevistas anonimizadas y contraste documental del estudio; no es cita literal ni expediente verificado.",
+    "nota": "Reconstrucción analítica; no equivale a un episodio independiente adicional del consolidado.",
+    "secuencia": [
+      "Relatos de solicitud por vías diferentes.",
+      "Derivación, planificación y resguardo mencionados separadamente.",
+      "Otra fuente limita lo que llegó a denuncia en su unidad."
+    ],
+    "dudas": [
+      "No se estableció que las fuentes hablen de las mismas personas o expediente.",
+      "Un plan no acredita su ejecución por sí solo.",
+      "La prevención no prueba que ya hubiera ocurrido una extorsión."
+    ]
+  },
+  {
+    "caso_id": "CP06",
+    "titulo": "Interrupción de comunicación sin demanda descrita",
+    "tema": "limites",
+    "fecha": "Relato examinado en el marco del estudio de las elecciones de 2026. La fecha precisa del episodio no se establece en esta ficha pública.",
+    "lugar": "Detalle territorial reservado para reducir la posibilidad de identificar a las personas.",
+    "tipo_de_hecho": "Afectación de comunicación referida a una autoridad y atribución discutida.",
+    "persona_o_grupo_afectado": "Personas de un equipo de campaña, sin número determinado.",
+    "que_ocurrio": "Una fuente reproduce un reporte de interrupción de comunicación y medidas para recuperarla. La atribución a un tercero fue discutida y no estaba respaldada por prueba en el relato. La coordinación de actividades se mantiene separada de la investigación del incidente.",
+    "relacion_electoral": "La afectación se sitúa en actividad electoral, pero no describe una demanda que permita clasificarla como extorsión.",
+    "fuente": "Síntesis de entrevistas anonimizadas y contraste documental del estudio; no es cita literal ni expediente verificado.",
+    "nota": "Reconstrucción analítica; no equivale a un episodio independiente adicional del consolidado.",
+    "secuencia": [
+      "Reporte de una afectación de comunicación.",
+      "Atribución discutida y falta de prueba señalada.",
+      "Gestión del servicio y coordinación preventiva, sin equivalencia a una denuncia penal."
+    ],
+    "dudas": [
+      "No existe enlace documental individual confirmado del incidente en las fuentes revisadas.",
+      "El año y la fecha del incidente, así como algunos términos, siguen por confirmar.",
+      "No se atribuye autoría ni se completa una exigencia no relatada."
+    ]
+  }
+]
