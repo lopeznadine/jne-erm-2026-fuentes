@@ -130,5 +130,38 @@
     "estado_vinculo": "Vínculo revisado",
     "lectura": "Los pasajes siguientes hablan de roces y pintas. No se los reclasifica como extorsión.",
     "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  },
+  {
+    "voz_id": "V13",
+    "titulo": "La distancia y la orientación para denunciar",
+    "texto": "algunos candidatos están lejos de la ciudad y no saben cómo o dónde hacerlo.",
+    "region": "Áncash",
+    "perfil": "Policía y fiscalía",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro individual del aplicativo",
+    "lectura": "La fuente sitúa la dificultad en el acceso y la orientación: propone acudir a la comisaría de la jurisdicción.",
+    "cotejo": "Texto contrastado con la respuesta original del formulario."
+  },
+  {
+    "voz_id": "V14",
+    "titulo": "El temor antes de denunciar",
+    "texto": "en algunos casos las víctimas tienen temor a represalias.",
+    "region": "La Libertad",
+    "perfil": "Policía y fiscalía",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro individual del aplicativo",
+    "lectura": "El informante identifica el temor como una razón que puede frenar la denuncia.",
+    "cotejo": "Texto contrastado con la respuesta original del formulario."
+  },
+  {
+    "voz_id": "V15",
+    "titulo": "Coordinar también con los medios",
+    "texto": "Coordinación permanente entre PNP, Ministerio Público y medios de comunicación para  socializar información real de los hechos.",
+    "region": "La Libertad",
+    "perfil": "Periodismo",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro individual del aplicativo",
+    "lectura": "La propuesta periodística reúne atención oportuna y circulación de información contrastada.",
+    "cotejo": "Texto contrastado con la respuesta original del formulario."
   }
 ]

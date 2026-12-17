@@ -24,7 +24,7 @@
   "unidades_reserva": 25,
   "unidades_sin_identificar": 6,
   "codigos": 36,
-  "citas_publicas": 12,
+  "citas_publicas": 15,
   "casos_analiticos": 8,
   "regla": "Registros, documentos, unidades y casos analíticos son unidades distintas; no se suman como personas o episodios."
 }
