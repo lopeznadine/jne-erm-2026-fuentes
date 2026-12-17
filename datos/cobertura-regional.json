@@ -1,42 +1,114 @@
 [
   {
-    "region": "Amazonas",
-    "registros_enviados": 3
+    "Región": "Amazonas",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 3
   },
   {
-    "region": "Arequipa",
-    "registros_enviados": 4
+    "Región": "Áncash",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 1,
+    "Total enviado": 4
   },
   {
-    "region": "Cajamarca",
-    "registros_enviados": 5
+    "Región": "Arequipa",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 1,
+    "Total enviado": 4
   },
   {
-    "region": "Junín",
-    "registros_enviados": 3
+    "Región": "Cajamarca",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 3,
+    "Organizaciones políticas": 0,
+    "Total enviado": 5
   },
   {
-    "region": "La Libertad",
-    "registros_enviados": 4
+    "Región": "Junín",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 3
   },
   {
-    "region": "Moquegua",
-    "registros_enviados": 5
+    "Región": "La Libertad",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 2,
+    "Organizaciones políticas": 0,
+    "Total enviado": 4
   },
   {
-    "region": "Pasco",
-    "registros_enviados": 3
+    "Región": "Lambayeque",
+    "Periodismo": 0,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 0,
+    "Organizaciones políticas": 1,
+    "Total enviado": 2
   },
   {
-    "region": "Tacna",
-    "registros_enviados": 3
+    "Región": "Lima",
+    "Periodismo": 1,
+    "Policía y fiscalía": 0,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 2
   },
   {
-    "region": "Áncash",
-    "registros_enviados": 4
+    "Región": "Loreto",
+    "Periodismo": 0,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 2
   },
   {
-    "region": "Regiones con menor cobertura (5)",
-    "registros_enviados": 10
+    "Región": "Moquegua",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 2,
+    "Organizaciones políticas": 1,
+    "Total enviado": 5
+  },
+  {
+    "Región": "Pasco",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 3
+  },
+  {
+    "Región": "Piura",
+    "Periodismo": 0,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 2
+  },
+  {
+    "Región": "Puno",
+    "Periodismo": 1,
+    "Policía y fiscalía": 0,
+    "Prefecturas y subprefecturas": 0,
+    "Organizaciones políticas": 1,
+    "Total enviado": 2
+  },
+  {
+    "Región": "Tacna",
+    "Periodismo": 1,
+    "Policía y fiscalía": 1,
+    "Prefecturas y subprefecturas": 1,
+    "Organizaciones políticas": 0,
+    "Total enviado": 3
   }
 ]

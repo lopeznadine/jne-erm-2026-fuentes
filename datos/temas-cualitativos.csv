@@ -1,0 +1,65 @@
+﻿Universo,Tema,Perfil,Fuentes con tema,Fuentes elegibles
+Registro o vínculo revisado,Dinero exigido,Periodismo,2,10
+Registro o vínculo revisado,Dinero exigido,Policía y fiscalía,2,11
+Registro o vínculo revisado,Dinero exigido,Prefecturas y subprefecturas,0,11
+Registro o vínculo revisado,Dinero exigido,Organizaciones políticas,0,4
+Registro o vínculo revisado,Retiro o cambio político,Periodismo,1,10
+Registro o vínculo revisado,Retiro o cambio político,Policía y fiscalía,1,11
+Registro o vínculo revisado,Retiro o cambio político,Prefecturas y subprefecturas,1,11
+Registro o vínculo revisado,Retiro o cambio político,Organizaciones políticas,0,4
+Registro o vínculo revisado,Ventaja no monetaria,Periodismo,0,10
+Registro o vínculo revisado,Ventaja no monetaria,Policía y fiscalía,0,11
+Registro o vínculo revisado,Ventaja no monetaria,Prefecturas y subprefecturas,0,11
+Registro o vínculo revisado,Ventaja no monetaria,Organizaciones políticas,1,4
+Registro o vínculo revisado,Etiqueta sin pedido precisado,Periodismo,1,10
+Registro o vínculo revisado,Etiqueta sin pedido precisado,Policía y fiscalía,1,11
+Registro o vínculo revisado,Etiqueta sin pedido precisado,Prefecturas y subprefecturas,0,11
+Registro o vínculo revisado,Etiqueta sin pedido precisado,Organizaciones políticas,1,4
+Registro o vínculo revisado,Denuncia o garantías,Periodismo,0,10
+Registro o vínculo revisado,Denuncia o garantías,Policía y fiscalía,4,11
+Registro o vínculo revisado,Denuncia o garantías,Prefecturas y subprefecturas,3,11
+Registro o vínculo revisado,Denuncia o garantías,Organizaciones políticas,0,4
+Registro o vínculo revisado,Actuación institucional,Periodismo,1,10
+Registro o vínculo revisado,Actuación institucional,Policía y fiscalía,5,11
+Registro o vínculo revisado,Actuación institucional,Prefecturas y subprefecturas,2,11
+Registro o vínculo revisado,Actuación institucional,Organizaciones políticas,0,4
+Registro o vínculo revisado,Negativas y límites de conocimiento,Periodismo,8,10
+Registro o vínculo revisado,Negativas y límites de conocimiento,Policía y fiscalía,11,11
+Registro o vínculo revisado,Negativas y límites de conocimiento,Prefecturas y subprefecturas,11,11
+Registro o vínculo revisado,Negativas y límites de conocimiento,Organizaciones políticas,1,4
+Registro o vínculo revisado,Efectos y precauciones,Periodismo,2,10
+Registro o vínculo revisado,Efectos y precauciones,Policía y fiscalía,0,11
+Registro o vínculo revisado,Efectos y precauciones,Prefecturas y subprefecturas,1,11
+Registro o vínculo revisado,Efectos y precauciones,Organizaciones políticas,2,4
+Documento contextual,Dinero exigido,Periodismo,0,1
+Documento contextual,Dinero exigido,Policía y fiscalía,1,2
+Documento contextual,Dinero exigido,Prefecturas y subprefecturas,0,5
+Documento contextual,Dinero exigido,Organizaciones políticas,0,1
+Documento contextual,Retiro o cambio político,Periodismo,0,1
+Documento contextual,Retiro o cambio político,Policía y fiscalía,0,2
+Documento contextual,Retiro o cambio político,Prefecturas y subprefecturas,2,5
+Documento contextual,Retiro o cambio político,Organizaciones políticas,1,1
+Documento contextual,Ventaja no monetaria,Periodismo,0,1
+Documento contextual,Ventaja no monetaria,Policía y fiscalía,0,2
+Documento contextual,Ventaja no monetaria,Prefecturas y subprefecturas,0,5
+Documento contextual,Ventaja no monetaria,Organizaciones políticas,0,1
+Documento contextual,Etiqueta sin pedido precisado,Periodismo,0,1
+Documento contextual,Etiqueta sin pedido precisado,Policía y fiscalía,0,2
+Documento contextual,Etiqueta sin pedido precisado,Prefecturas y subprefecturas,0,5
+Documento contextual,Etiqueta sin pedido precisado,Organizaciones políticas,0,1
+Documento contextual,Denuncia o garantías,Periodismo,0,1
+Documento contextual,Denuncia o garantías,Policía y fiscalía,1,2
+Documento contextual,Denuncia o garantías,Prefecturas y subprefecturas,1,5
+Documento contextual,Denuncia o garantías,Organizaciones políticas,1,1
+Documento contextual,Actuación institucional,Periodismo,0,1
+Documento contextual,Actuación institucional,Policía y fiscalía,1,2
+Documento contextual,Actuación institucional,Prefecturas y subprefecturas,3,5
+Documento contextual,Actuación institucional,Organizaciones políticas,1,1
+Documento contextual,Negativas y límites de conocimiento,Periodismo,1,1
+Documento contextual,Negativas y límites de conocimiento,Policía y fiscalía,2,2
+Documento contextual,Negativas y límites de conocimiento,Prefecturas y subprefecturas,5,5
+Documento contextual,Negativas y límites de conocimiento,Organizaciones políticas,1,1
+Documento contextual,Efectos y precauciones,Periodismo,1,1
+Documento contextual,Efectos y precauciones,Policía y fiscalía,0,2
+Documento contextual,Efectos y precauciones,Prefecturas y subprefecturas,2,5
+Documento contextual,Efectos y precauciones,Organizaciones políticas,1,1

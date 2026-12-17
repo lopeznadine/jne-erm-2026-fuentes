@@ -1,0 +1,450 @@
+[
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Dinero exigido",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Dinero exigido",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Dinero exigido",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Dinero exigido",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 4,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 3,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Actuación institucional",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Actuación institucional",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 5,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Actuación institucional",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Actuación institucional",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 8,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 11,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 11,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 10
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 11
+  },
+  {
+    "Universo": "Registro o vínculo revisado",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 4
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Dinero exigido",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Dinero exigido",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Dinero exigido",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Dinero exigido",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Retiro o cambio político",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Ventaja no monetaria",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Etiqueta sin pedido precisado",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Denuncia o garantías",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Actuación institucional",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Actuación institucional",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Actuación institucional",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 3,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Actuación institucional",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 5,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Negativas y límites de conocimiento",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Periodismo",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Policía y fiscalía",
+    "Fuentes con tema": 0,
+    "Fuentes elegibles": 2
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Prefecturas y subprefecturas",
+    "Fuentes con tema": 2,
+    "Fuentes elegibles": 5
+  },
+  {
+    "Universo": "Documento contextual",
+    "Tema": "Efectos y precauciones",
+    "Perfil": "Organizaciones políticas",
+    "Fuentes con tema": 1,
+    "Fuentes elegibles": 1
+  }
+]

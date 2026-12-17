@@ -1,11 +1,15 @@
-﻿Región o grupo de cobertura,Registros enviados
-Amazonas,3
-Arequipa,4
-Cajamarca,5
-Junín,3
-La Libertad,4
-Moquegua,5
-Pasco,3
-Tacna,3
-Áncash,4
-Regiones con menor cobertura (5),10
+﻿Región,Periodismo,Policía y fiscalía,Prefecturas y subprefecturas,Organizaciones políticas,Total enviado
+Amazonas,1,1,1,0,3
+Áncash,1,1,1,1,4
+Arequipa,1,1,1,1,4
+Cajamarca,1,1,3,0,5
+Junín,1,1,1,0,3
+La Libertad,1,1,2,0,4
+Lambayeque,0,1,0,1,2
+Lima,1,0,1,0,2
+Loreto,0,1,1,0,2
+Moquegua,1,1,2,1,5
+Pasco,1,1,1,0,3
+Piura,0,1,1,0,2
+Puno,1,0,0,1,2
+Tacna,1,1,1,0,3

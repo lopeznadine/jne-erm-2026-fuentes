@@ -1,18 +1,26 @@
 [
   {
-    "perfil": "Periodismo",
-    "registros_enviados": 11
+    "Perfil": "Periodismo",
+    "Registros enviados": 11,
+    "Grupos con formulario o vínculo revisado": 10,
+    "Documentos contextuales separados": 1
   },
   {
-    "perfil": "Policía y fiscalía",
-    "registros_enviados": 12
+    "Perfil": "Policía y fiscalía",
+    "Registros enviados": 12,
+    "Grupos con formulario o vínculo revisado": 11,
+    "Documentos contextuales separados": 2
   },
   {
-    "perfil": "Prefecturas y subprefecturas",
-    "registros_enviados": 16
+    "Perfil": "Prefecturas y subprefecturas",
+    "Registros enviados": 16,
+    "Grupos con formulario o vínculo revisado": 11,
+    "Documentos contextuales separados": 5
   },
   {
-    "perfil": "Organizaciones políticas",
-    "registros_enviados": 5
+    "Perfil": "Organizaciones políticas",
+    "Registros enviados": 5,
+    "Grupos con formulario o vínculo revisado": 4,
+    "Documentos contextuales separados": 1
   }
 ]

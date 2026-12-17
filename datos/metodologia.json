@@ -1,19 +1,22 @@
 {
-  "version": "1.0",
+  "edicion": "Análisis temático comparativo de entrevistas",
   "fecha_corte": "2026-12-16",
-  "registros_enviados": 44,
-  "perfiles": 4,
-  "regiones_del_corpus_principal": 14,
-  "borradores_con_relato_en_reserva": 5,
-  "grupos_sin_identificar": 1,
-  "casos_analiticos": 6,
-  "unidad": "Registro enviado con fuentes relacionadas; no número de víctimas o episodios.",
-  "publicacion": "Paráfrasis y agregados; se omiten entrevistas completas, citas acústicas no cotejadas y correspondencias privadas.",
-  "regla_celdas_pequenas": "Se agrupan regiones con menos de tres registros. No se publica cruce región/perfil ni vínculo de caso a región o cargo.",
-  "limitaciones": [
-    "Selección por disponibilidad de gestores e informantes, sin representatividad estadística.",
-    "Las correspondencias contextuales y los enlaces de episodios pendientes siguen señalados.",
-    "No se verificó la fidelidad acústica; no se publican citas literales de audio.",
-    "Las seis reconstrucciones no se sumaron al consolidado de 108 episodios."
+  "universos": {
+    "registros_enviados": 44,
+    "grupos_con_texto_formulario_o_vinculo_revisado": 36,
+    "documentos_contextuales_separados": 9,
+    "borradores_con_relato_en_reserva": 5,
+    "grupo_pendiente": 1
+  },
+  "conteo": "Presencia una vez por grupo o documento y por categoría; no conteo de víctimas, episodios o población.",
+  "fuentes": "Respuestas del aplicativo, TXT, SRT, decisiones de preparación y cotejo dirigido de grabaciones locales.",
+  "cotejo_sonoro": "Nueve ventanas con segundo reconocimiento automático local; no escucha humana ni certificación acústica.",
+  "privacidad": "Extractos cortos y paráfrasis; contexto departamental y perfiles amplios. Sin nombres, identificadores del aplicativo, audios, consentimientos completos o correspondencias privadas.",
+  "limites": [
+    "El formulario recoge escritura mediada por el gestor; no se presenta como transcripción literal de voz.",
+    "Se usa la atribución de voz de la preparación textual, aún no diarización acústica completa.",
+    "Los nueve documentos contextuales no se asignan como identidades confirmadas ni se suman como personas nuevas.",
+    "Una palabra puede estar negada; presencia léxica no equivale a hecho ocurrido o actuación ejecutada.",
+    "Los códigos temáticos son categorías interpretativas; varias pueden concurrir en una fuente."
   ]
 }

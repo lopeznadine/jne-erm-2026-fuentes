@@ -1,0 +1,134 @@
+[
+  {
+    "voz_id": "V01",
+    "titulo": "La candidatura y el móvil de la presión",
+    "texto": "La extorsión consistía en pedir dinero, no estaba asociado a su participación en el proceso electoral.",
+    "region": "Cajamarca",
+    "perfil": "Policía y fiscalía",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro del aplicativo",
+    "lectura": "El propio registro deslinda el propósito electoral. No completa quién presionaba ni por qué.",
+    "cotejo": "Texto del formulario registrado por el gestor; comprobado contra la extracción."
+  },
+  {
+    "voz_id": "V02",
+    "titulo": "La conducta política expresamente exigida",
+    "texto": "Le exigían retirarse de la política […] bajo amenazas de muerte.",
+    "region": "La Libertad",
+    "perfil": "Policía y fiscalía",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro del aplicativo",
+    "lectura": "Se omite un monto para reducir identificación. El retiro exigido se distingue de un retiro efectivamente ocurrido.",
+    "cotejo": "Texto del formulario registrado por el gestor; comprobado contra la extracción."
+  },
+  {
+    "voz_id": "V03",
+    "titulo": "Evitar el contacto también limita lo conocido",
+    "texto": "evitamos contestar llamadas también de números desconocidos.",
+    "region": "Puno",
+    "perfil": "Organizaciones políticas",
+    "soporte": "TXT y SRT",
+    "estado_vinculo": "Vínculo revisado",
+    "lectura": "La respuesta describe una práctica de cuidado. Se recorta antes de una frase cuya negación requiere escucha humana; no se afirma que evitar el contacto elimine el riesgo.",
+    "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  },
+  {
+    "voz_id": "V04",
+    "titulo": "No pedir ayuda tiene una explicación propia",
+    "texto": "Apoyo no, porque como es un tema político, a veces en la política se usa la victimización, por eso no se usó.",
+    "region": "Puno",
+    "perfil": "Organizaciones políticas",
+    "soporte": "TXT y SRT",
+    "estado_vinculo": "Vínculo revisado",
+    "lectura": "Es la explicación del informante sobre su decisión; no una valoración de quien analiza sobre las personas que denuncian.",
+    "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  },
+  {
+    "voz_id": "V05",
+    "titulo": "No disponer del registro no es negar el hecho",
+    "texto": "la información no la tengo […] a la mano",
+    "region": "Tacna",
+    "perfil": "Policía y fiscalía",
+    "soporte": "TXT y SRT",
+    "estado_vinculo": "Vínculo revisado",
+    "lectura": "Se omite una expresión que diverge en el reconocimiento automático. La falta de información accesible se diferencia de ausencia de denuncias o de hechos en todo el territorio.",
+    "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  },
+  {
+    "voz_id": "V06",
+    "titulo": "Una negativa acotada a lo que se conoce",
+    "texto": "No se ha escuchado durante esta campaña, no se ha tenido referencia a este respecto.",
+    "region": "Puno",
+    "perfil": "Periodismo",
+    "soporte": "TXT y SRT",
+    "estado_vinculo": "Vínculo revisado",
+    "lectura": "La cobertura de una voz de prensa no representa todos los hechos del departamento.",
+    "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  },
+  {
+    "voz_id": "V07",
+    "titulo": "Una respuesta dentro de la organización",
+    "texto": "No, no se buscó apoyo, sólo reuniones con la gente del partido.",
+    "region": "Áncash",
+    "perfil": "Organizaciones políticas",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro del aplicativo",
+    "lectura": "No solicitar apoyo externo se distingue de que una institución lo hubiera denegado.",
+    "cotejo": "Texto del formulario registrado por el gestor; comprobado contra la extracción."
+  },
+  {
+    "voz_id": "V08",
+    "titulo": "Invitación a un trámite y solicitud presentada",
+    "texto": "de parte de la Prefectura solicitamos al candidato pueda pedir las garantías pero no lo hizo.",
+    "region": "Junín",
+    "perfil": "Prefecturas y subprefecturas",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro del aplicativo",
+    "lectura": "El registro habla de un trámite específico. No permite negar otras vías de atención.",
+    "cotejo": "Texto del formulario registrado por el gestor; comprobado contra la extracción."
+  },
+  {
+    "voz_id": "V09",
+    "titulo": "Conflictividad que la fuente diferencia de extorsión",
+    "texto": "algo de \"guerra sucia\" y denuncias cruzadas por el presunto uso de recursos públicos en campaña pero nada relacionado a extorsiones y atentados contra candidatos.",
+    "region": "Amazonas",
+    "perfil": "Periodismo",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro del aplicativo",
+    "lectura": "La circulación de acusaciones no acredita su contenido o falsedad. Se conserva la delimitación de la fuente.",
+    "cotejo": "Texto del formulario registrado por el gestor; comprobado contra la extracción."
+  },
+  {
+    "voz_id": "V10",
+    "titulo": "Lo que no ingresó al canal institucional",
+    "texto": "No se recibieron alertas ni solicitudes formales relacionadas con amenazas, cobros bajo amenaza o actos de intimidación",
+    "region": "Arequipa",
+    "perfil": "Prefecturas y subprefecturas",
+    "soporte": "TXT y SRT",
+    "estado_vinculo": "Vínculo revisado",
+    "lectura": "La negativa corresponde al ámbito de actuación de la autoridad consultada. Se recorta antes de un topónimo dudoso, sin convertirla en negativa departamental.",
+    "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  },
+  {
+    "voz_id": "V11",
+    "titulo": "Protección privada como respuesta relatada",
+    "texto": "realmente uno mismo debe ver por su seguridad, por ello contrate personal de resguardo particular",
+    "region": "Lambayeque",
+    "perfil": "Organizaciones políticas",
+    "soporte": "Formulario",
+    "estado_vinculo": "Registro del aplicativo",
+    "lectura": "El contexto escrito aclara que no había recibido amenazas. El cuidado preventivo no demuestra un episodio extorsivo.",
+    "cotejo": "Texto del formulario registrado por el gestor; comprobado contra la extracción."
+  },
+  {
+    "voz_id": "V12",
+    "titulo": "Negar demanda económica y describir otros conflictos",
+    "texto": "Bueno, tanto así como el tema del dinero y amenazas directas, no, ¿no?",
+    "region": "Tacna",
+    "perfil": "Periodismo",
+    "soporte": "TXT y SRT",
+    "estado_vinculo": "Vínculo revisado",
+    "lectura": "Los pasajes siguientes hablan de roces y pintas. No se los reclasifica como extorsión.",
+    "cotejo": "Extracto comprobado contra TXT/SRT; escucha humana pendiente. El contraste automático selectivo, cuando se indica en los límites, no sustituye la escucha."
+  }
+]

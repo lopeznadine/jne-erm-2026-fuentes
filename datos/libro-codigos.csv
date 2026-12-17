@@ -1,4 +1,4 @@
-﻿Código analítico,Nombre,Eje,Definición,Incluir,Excluir,Origen,Versión
+﻿Código,Nombre,Eje,Definición,Incluir,Excluir,Origen,Versión
 EX_DINERO,Pedido de dinero referido,Conducta y exigencia,Un relato menciona una exigencia o pedido económico dirigido al afectado.,Pedido de dinero narrado y su destinatario. Registrar por separado si se describe amenaza.,"Aportes voluntarios, gasto de campaña o cualquier mención genérica de dinero. El código solo no acredita extorsión.",deductivo,0.1
 EX_RETIRO,Exigencia de retiro o cambio político,Conducta y exigencia,Se relata un pedido de abandonar la contienda o modificar una actividad política.,"Retirarse, dejar campaña, faltar a debate o dejar de tratar un asunto.","Retiro consumado sin información de una exigencia, o malestar general.",deductivo,0.1
 EX_OTRA_VENTAJA,Ventaja no monetaria solicitada,Conducta y exigencia,"Se pide una posición, servicio u otra ventaja concreta distinta de un monto de dinero.",Contratación o incorporación a equipo vinculada en el relato con una presión.,Inferir monto o financiamiento impuesto cuando no se relata entrega de recursos.,deductivo,0.1
